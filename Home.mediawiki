@@ -1,3 +1,33 @@
-== WikiCloth ==
+Ruby implementation of the MediaWiki markup language.
 
-test
+== Supports ==
+
+* Variables, Templates <code>{{ ... }}</code>
+* Links
+** External Links <code>[ ... ]</code>
+** Internal Links, Images <code>[[ ... ]]</code>
+* Wikimedia Markup
+** <code>== Headings ==</code>
+** Lists (*#;:)
+** <code>bold ('''), italic ('') or both (''''')</code>
+** Horizontal rule (<code>----</code>)
+** Tables 
+** Table of Contents 
+* &lt;code&gt;,&lt;nowiki&gt;,&lt;pre&gt; (disable wiki markup)
+** space at the beginning of a line (&lt;pre&gt;) 
+* &lt;ref&gt; and &lt;references/&gt; support
+* html sanitization 
+
+== Install ==
+
+  git clone git://github.com/nricciar/wikicloth.git
+  cd wikicloth/
+  rake gem
+  sudo gem install pkg/wikicloth-0.5.0.gem
+
+== Usage ==
+
+<pre>  @wiki = WikiCloth::Parser.new({
+    :data => "<nowiki>{{test}}</nowiki> ''Hello {{test}}!''\n",
+    :params => { "test" => "World" } })
+  @wiki.to_html => "<p>&#123;&#123;test&#125;&#125;  <i>Hello World!</i></p>"</pre>
