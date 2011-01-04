@@ -8,8 +8,8 @@ Ruby implementation of the MediaWiki markup language.
 ** Internal Links, Images <code>[[ ... ]]</code>
 * Wikimedia Markup
 ** <code>== Headings ==</code>
-** Lists (*#;:)
-** <code>bold ('''), italic ('') or both (''''')</code>
+** Lists (<code>*#;:</code>)
+** bold (<code>'''</code>), italic (<code>''</code>) or both (<code>'''''</code>)
 ** Horizontal rule (<code>----</code>)
 ** Tables 
 ** Table of Contents 
@@ -20,10 +20,10 @@ Ruby implementation of the MediaWiki markup language.
 
 == Install ==
 
-  git clone git://github.com/nricciar/wikicloth.git
+<pre>  git clone git://github.com/nricciar/wikicloth.git
   cd wikicloth/
   rake gem
-  sudo gem install pkg/wikicloth-0.5.0.gem
+  sudo gem install pkg/wikicloth-0.5.0.gem</pre>
 
 == Usage ==
 
