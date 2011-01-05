@@ -1,0 +1,33 @@
+Currently the following parser functions are implemented in [[ WikiCloth | Home ]].
+
+* #if
+* #switch
+* #expr
+* #ifeq
+* #len
+* #sub
+* #pad
+* #iferror
+* #capture
+* lc
+* uc
+* ucfirst
+* lcfirst
+* plural
+
+<nowiki>*</nowiki> See [http://www.mediawiki.org/wiki/Help:Extension:ParserFunctions Parser functions @ MedaWiki.org] for additional documentation on the usage and syntax.
+
+== Extending WikiCloth ==
+
+Additional parser functions can be added by [[extending WikiCloth::Parser| WikiCloth::Parser]].
+
+<pre>  class WikiParser < WikiCloth::Parser
+    function do |name,params|
+      case name
+      when "date"
+        Time.now
+      end
+    end
+  end</pre>
+
+Now <code>{{date}}</code> will return the current date.
