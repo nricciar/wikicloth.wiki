@@ -1,4 +1,4 @@
-Ruby implementation of the MediaWiki markup language.
+WikiCloth is a Ruby implementation of the [http://www.mediawiki.org/wiki/Markup_spec MediaWiki markup language].
 
 == Supports ==
 
@@ -11,12 +11,12 @@ Ruby implementation of the MediaWiki markup language.
 ** Lists (<code>*#;:</code>)
 ** bold (<code>'''</code>), italic (<code>''</code>) or both (<code>'''''</code>)
 ** Horizontal rule (<code>----</code>)
-** Tables 
+** [[ Tables ]]
 ** Table of Contents 
 * &lt;code&gt;,&lt;nowiki&gt;,&lt;pre&gt; (disable wiki markup)
 ** space at the beginning of a line (&lt;pre&gt;) 
 * &lt;ref&gt; and &lt;references/&gt; support
-* html sanitization 
+* [[ html sanitization ]]
 
 == Install ==
 
