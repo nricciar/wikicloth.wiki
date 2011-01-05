@@ -3,6 +3,7 @@ WikiCloth is a Ruby implementation of the [http://www.mediawiki.org/wiki/Markup_
 == Supports ==
 
 * Variables, Templates <code>{{ ... }}</code>
+** [[ Parser Functions ]]
 * Links
 ** External Links <code>[ ... ]</code>
 ** Internal Links, Images <code>[[ ... ]]</code>
