@@ -22,8 +22,7 @@ WikiCloth is a Ruby implementation of the [http://www.mediawiki.org/wiki/Markup_
 
 <pre>  git clone git://github.com/nricciar/wikicloth.git
   cd wikicloth/
-  rake gem
-  sudo gem install pkg/wikicloth-0.5.0.gem</pre>
+  rake install</pre>
 
 == Usage ==
 
