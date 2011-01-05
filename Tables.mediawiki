@@ -6,27 +6,27 @@ As a general rule, it is best to avoid using a table unless you need one. Table 
 {|cellpadding="5" cellspacing="0" border="1"
 |
  <code>{|</code>
-| '''table start'''
+|'''table start'''
 |-
 |
  <code>|+</code>
-| table '''caption,''' ''optional;'' only between '''table start''' and first '''table row'''
+|table '''caption,''' ''optional;'' only between '''table start''' and first '''table row'''
 |-
 |
  <code>|-</code>
-| '''table row,''' ''optional on first row'' -- wiki engine assumes the first row
+|'''table row,''' ''optional on first row'' -- wiki engine assumes the first row
 |-
 |
  <code>!</code> 
-| '''table header''' cell, ''optional.'' Consecutive '''table header''' cells may be added on same line separated by double marks (<code>!!</code>) or start on new lines, each with its own single mark (<code>!</code>).
+|'''table header''' cell, ''optional.'' Consecutive '''table header''' cells may be added on same line separated by double marks (<code>!!</code>) or start on new lines, each with its own single mark (<code>!</code>).
 |- 
 |
  <code>|</code>
-| '''table data''' cell, ''required!'' Consecutive '''table data''' cells may be added on same line separated by double marks (<code><nowiki>||</nowiki></code>) or start on new lines, each with its own single mark (<code><nowiki>|</nowiki></code>).
+|'''table data''' cell, ''required!'' Consecutive '''table data''' cells may be added on same line separated by double marks (<code><nowiki>||</nowiki></code>) or start on new lines, each with its own single mark (<code><nowiki>|</nowiki></code>).
 |-
 |
  <code>|}</code>
-| '''table end''' 
+|'''table end''' 
 |}
 *The above marks must '''start on a new line''' except the double <code>||</code> and <code>!!</code> for optionally adding consecutive cells to a line. However, blank spaces at the beginning of a line are ignored.
 *'''XHTML attributes.''' Each mark, except table end, optionally accepts one or more XHTML attributes. Attributes must be on the same line as the mark. Separate attributes from each other with a single space. 
