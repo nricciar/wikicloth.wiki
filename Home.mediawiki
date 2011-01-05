@@ -28,7 +28,7 @@ WikiCloth is a Ruby implementation of the [http://www.mediawiki.org/wiki/Markup_
 == Usage ==
 
 <pre>  @wiki = WikiCloth::Parser.new({
-    :data => "<nowiki>{{test}}</nowiki> ''Hello {{test}}!''\n",
+    :data => "<nowiki>{{test}}</nowiki> ''Hello {{test}}!''",
     :params => { "test" => "World" } })
   @wiki.to_html => "<p>&#123;&#123;test&#125;&#125;  <i>Hello World!</i></p>"</pre>
 
