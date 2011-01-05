@@ -1,0 +1,35 @@
+Most features of WikiCloth can be overridden as needed by extending the WikiCloth::Parser class...
+
+<pre>  class WikiParser < WikiCloth::Parser
+
+    url_for do |page|
+      "javascript:alert('You clicked on: #{page}');"
+    end
+
+    link_attributes_for do |page|
+      { :href => url_for(page) }
+    end
+
+    template do |template|
+      "Hello {{{1}}}" if template == "hello"
+    end
+
+    external_link do |url,text|
+      "<a href=\"#{url}\" target=\"_blank\" class=\"exlink\">#{text.blank? ? url : text}</a>"
+    end
+
+  end</pre>
+
+Now instead of calling WikiCloth::Parser directly call your new class.
+
+<pre>  @wiki = WikiParser.new({
+    :params => { "PAGENAME" => "Testing123" },
+    :data => "{{hello|world}} From {{ PAGENAME }} -- [www.google.com]"
+  })
+
+  @wiki.to_html</pre>
+
+output:
+<pre>  <p>
+  Hello world From Testing123 -- <a href="http://www.google.com" target="_blank" class="exlink">http://www.google.com</a>
+  </p></pre>
