@@ -8,4 +8,4 @@ src, id, name, style, class, href, start, value, colspan, align, border, cellpad
 
 == Github (MediaWiki Support) ==
 
-Github does additional html sanitation of the WikiCloth MediaWiki output.  See [http://github.com/github/gollum/blob/master/docs/sanitization.md] for additional details.
+Github does additional html sanitation of the WikiCloth html output.  See [http://github.com/github/gollum/blob/master/docs/sanitization.md] for additional details.
