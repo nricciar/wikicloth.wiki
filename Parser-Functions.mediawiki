@@ -19,7 +19,7 @@ Currently the following parser functions are implemented in [[ WikiCloth | Home 
 
 == Extending WikiCloth ==
 
-Additional parser functions can be added by [[extending WikiCloth::Parser| WikiCloth::Parser]].
+Additional parser functions can be added by [[ WikiCloth::Parser | extending WikiCloth::Parser]].
 
 <pre>  class WikiParser < WikiCloth::Parser
     function do |name,params|
