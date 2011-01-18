@@ -32,4 +32,4 @@ WikiCloth is a Ruby implementation of the [http://www.mediawiki.org/wiki/Markup_
     :params => { "test" => "World" } })
   @wiki.to_html => "<p>&#123;&#123;test&#125;&#125;  <i>Hello World!</i></p>"</pre>
 
-Additional support for templates, and custom behavior can be added by [[ extending the WikiCloth::Parser | WikiCloth::Parser ]] class.
+Additional support for templates, and custom behavior can be added by [[ WikiCloth::Parser | extending the WikiCloth::Parser ]] class.
