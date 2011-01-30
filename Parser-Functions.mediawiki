@@ -1,4 +1,4 @@
-Currently the following parser functions are implemented in [[ WikiCloth | Home ]].
+Currently the following parser functions are implemented in [[ Home | WikiCloth ]].
 
 * #if
 * #switch
