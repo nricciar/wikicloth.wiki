@@ -1,6 +1,6 @@
 '''Tables''' may be authored in wiki pages using either XHTML table elements directly, or using wikicode formatting to define the table. XHTML table elements and their use are well described on various web pages and will not be discussed here. The benefit of wikicode is that the table is constructed of character symbols which tend to make it easier to perceive the table structure in the article editing view compared to XHTML table elements.
 
-As a general rule, it is best to avoid using a table unless you need one. Table markup often complicates page editing.
+As a general rule, it is best to avoid using a table unless you need one. Table markup often complicates page editing. 
 
 == Wiki table markup summary ==
 {|cellpadding="5" cellspacing="0" border="1"
